@@ -6,7 +6,7 @@ on:
 #When updating images change image tag below to correspond to changes
 env:
   IMAGE_NAME: contrasted
-  IMAGE_TAG: 1.0.0-7b05148
+  IMAGE_TAG: 1.0.0-7b05148_1
 
 jobs:
   build:
